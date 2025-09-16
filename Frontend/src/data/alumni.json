@@ -123,7 +123,6 @@
     "location": "New York, NY",
     "achievements": ["Spotify Engineering Excellence", "Built scalable microservices architecture", "Open source contributor"],
     "bio": "Backend engineer passionate about distributed systems and music technology. Working on Spotify's recommendation and discovery systems.",
-    "profileImage": "/images/profiles/alex.jpg",
     "isActive": true,
     "isMentor": true,
     "mentorshipAreas": ["Backend Development", "System Design", "Microservices"]

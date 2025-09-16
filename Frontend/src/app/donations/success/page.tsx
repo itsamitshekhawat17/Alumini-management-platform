@@ -149,7 +149,7 @@ export default function DonationSuccessPage() {
           >
             <Card className="bg-gray-50 border-gray-200">
               <CardHeader>
-                <CardTitle className="text-lg">What's Next?</CardTitle>
+                <CardTitle className="text-lg">What&apos;s Next?</CardTitle>
                 <CardDescription>Stay connected and see your impact</CardDescription>
               </CardHeader>
               <CardContent className="space-y-4">
@@ -169,7 +169,7 @@ export default function DonationSuccessPage() {
                 </div>
                 <div className="text-center pt-2">
                   <p className="text-sm text-gray-600 mb-3">
-                    You'll receive updates on how your donation is making a difference
+                    You&apos;ll receive updates on how your donation is making a difference
                   </p>
                   <Link href="/">
                     <Button variant="ghost" className="text-blue-600 hover:text-blue-700">
@@ -183,7 +183,7 @@ export default function DonationSuccessPage() {
 
           {/* Floating Hearts Animation */}
           <div className="absolute inset-0 pointer-events-none overflow-hidden">
-            {[...Array(6)].map((_, i) => (
+            {typeof window !== 'undefined' && [...Array(6)].map((_, i) => (
               <motion.div
                 key={i}
                 className="absolute"

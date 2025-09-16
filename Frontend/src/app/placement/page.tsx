@@ -43,7 +43,7 @@ export default function PlacementPage() {
 
   // Filter and sort companies
   const filteredAndSortedCompanies = useMemo(() => {
-    let filtered = enrichedCompanies.filter(company => {
+    const filtered = enrichedCompanies.filter(company => {
       const matchesSearch = 
         company.name.toLowerCase().includes(searchTerm.toLowerCase()) ||
         company.description.toLowerCase().includes(searchTerm.toLowerCase()) ||

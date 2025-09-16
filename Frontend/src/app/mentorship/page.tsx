@@ -233,7 +233,6 @@ export default function MentorshipPage() {
                       <div className="h-20 bg-gradient-to-r from-purple-500 to-blue-500 relative">
                         <div className="absolute -bottom-8 left-6">
                           <Avatar className="h-16 w-16 border-4 border-white shadow-lg">
-                            <AvatarImage src={mentor.profileImage} alt={mentor.name} />
                             <AvatarFallback className="bg-purple-100 text-purple-600 font-semibold">
                               {mentor.name.split(' ').map(n => n[0]).join('')}
                             </AvatarFallback>
@@ -248,11 +247,9 @@ export default function MentorshipPage() {
                       <CardHeader className="pt-12 pb-4">
                         <div className="flex justify-between items-start">
                           <div>
-                            <Link href={`/directory/${mentor.id}`}>
-                              <CardTitle className="text-lg font-semibold text-gray-900 hover:text-purple-600 transition-colors cursor-pointer">
-                                {mentor.name}
-                              </CardTitle>
-                            </Link>
+                            <CardTitle className="text-lg font-semibold text-gray-900 transition-colors">
+                              {mentor.name}
+                            </CardTitle>
                             <CardDescription className="text-sm font-medium text-gray-700 mb-1">
                               {mentor.role}
                             </CardDescription>
@@ -420,7 +417,6 @@ export default function MentorshipPage() {
               <div className="bg-gray-50 rounded-lg p-4">
                 <div className="flex items-center space-x-3">
                   <Avatar className="h-10 w-10">
-                    <AvatarImage src={selectedMentorData.profileImage} alt={selectedMentorData.name} />
                     <AvatarFallback>
                       {selectedMentorData.name.split(' ').map(n => n[0]).join('')}
                     </AvatarFallback>

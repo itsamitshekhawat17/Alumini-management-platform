@@ -295,7 +295,7 @@ export default function EventsPage() {
           <DialogHeader>
             <DialogTitle>RSVP for {selectedEventData?.title}</DialogTitle>
             <DialogDescription>
-              Confirm your attendance for this event. You'll receive a confirmation email with event details.
+              Confirm your attendance for this event. You&apos;ll receive a confirmation email with event details.
             </DialogDescription>
           </DialogHeader>
           {selectedEventData && (

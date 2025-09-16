@@ -4,15 +4,13 @@ import { motion } from "framer-motion";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
-import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
+import { Avatar, AvatarFallback } from "@/components/ui/avatar";
 import { 
   MapPin, 
   Building2, 
   Linkedin, 
-  MessageCircle,
-  ExternalLink
+  MessageCircle
 } from "lucide-react";
-import Link from "next/link";
 
 interface Alumni {
   id: string;
@@ -23,7 +21,6 @@ interface Alumni {
   role: string;
   linkedinUrl: string;
   location: string;
-  profileImage: string;
   isActive: boolean;
   isMentor: boolean;
 }
@@ -49,7 +46,6 @@ export function AlumniCard({ alumni, onConnect }: AlumniCardProps) {
           <div className="h-20 bg-gradient-to-r from-blue-500 to-blue-600 relative">
             <div className="absolute -bottom-8 left-6">
               <Avatar className="h-16 w-16 border-4 border-white shadow-lg">
-                <AvatarImage src={alumni.profileImage} alt={alumni.name} />
                 <AvatarFallback className="bg-blue-100 text-blue-600 font-semibold">
                   {alumni.name.split(' ').map(n => n[0]).join('')}
                 </AvatarFallback>
@@ -66,11 +62,9 @@ export function AlumniCard({ alumni, onConnect }: AlumniCardProps) {
           <div className="pt-12 pb-6 px-6">
             <div className="flex justify-between items-start mb-3">
               <div>
-                <Link href={`/directory/${alumni.id}`}>
-                  <h3 className="font-semibold text-lg text-gray-900 hover:text-blue-600 transition-colors cursor-pointer">
-                    {alumni.name}
-                  </h3>
-                </Link>
+                <h3 className="font-semibold text-lg text-gray-900 transition-colors">
+                  {alumni.name}
+                </h3>
                 <p className="text-sm text-gray-600 font-medium">{alumni.role}</p>
               </div>
               {alumni.isMentor && (
@@ -126,16 +120,6 @@ export function AlumniCard({ alumni, onConnect }: AlumniCardProps) {
                 >
                   <Linkedin className="h-4 w-4" />
                 </a>
-              </Button>
-              <Button
-                variant="outline"
-                size="sm"
-                asChild
-                className="px-3"
-              >
-                <Link href={`/directory/${alumni.id}`}>
-                  <ExternalLink className="h-4 w-4" />
-                </Link>
               </Button>
             </div>
           </div>
