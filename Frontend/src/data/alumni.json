@@ -11,7 +11,6 @@
     "location": "Mountain View, CA",
     "achievements": ["Google Cloud Certified", "Tech Lead for Gmail team", "Speaker at Google I/O 2023"],
     "bio": "Passionate software engineer with expertise in distributed systems and cloud computing. Currently leading a team of 8 engineers at Google.",
-    "profileImage": "/images/profiles/sarah.jpg",
     "isActive": true,
     "isMentor": true,
     "mentorshipAreas": ["Software Engineering", "Career Guidance", "Technical Leadership"]
@@ -28,7 +27,6 @@
     "location": "Seattle, WA",
     "achievements": ["Microsoft MVP", "Led Teams integration project", "Published in IEEE"],
     "bio": "Product manager with a strong technical background. Leading product strategy for Microsoft Teams collaboration features.",
-    "profileImage": "/images/profiles/michael.jpg",
     "isActive": true,
     "isMentor": true,
     "mentorshipAreas": ["Product Management", "Technology Strategy", "Leadership"]
@@ -45,7 +43,6 @@
     "location": "Los Gatos, CA",
     "achievements": ["Netflix Culture Award", "ML model improved user engagement by 15%", "Kaggle Grandmaster"],
     "bio": "Data scientist specializing in recommendation systems and machine learning. Working on Netflix's content personalization algorithms.",
-    "profileImage": "/images/profiles/emily.jpg",
     "isActive": true,
     "isMentor": true,
     "mentorshipAreas": ["Data Science", "Machine Learning", "Analytics"]
@@ -62,7 +59,6 @@
     "location": "Seattle, WA",
     "achievements": ["Amazon Leadership Award", "Reduced operational costs by $2M", "MBA from Wharton"],
     "bio": "Business analyst with expertise in operations optimization and strategic planning. Currently working on Amazon's supply chain efficiency.",
-    "profileImage": "/images/profiles/david.jpg",
     "isActive": true,
     "isMentor": false,
     "mentorshipAreas": []
@@ -79,7 +75,6 @@
     "location": "Palo Alto, CA",
     "achievements": ["Tesla Innovation Award", "Patent holder - Battery Management System", "IEEE Outstanding Engineer"],
     "bio": "Hardware engineer specializing in automotive electronics and battery systems. Contributing to Tesla's next-generation vehicle platforms.",
-    "profileImage": "/images/profiles/jessica.jpg",
     "isActive": true,
     "isMentor": true,
     "mentorshipAreas": ["Hardware Engineering", "Automotive Technology", "Innovation"]
@@ -96,7 +91,6 @@
     "location": "Cupertino, CA",
     "achievements": ["WWDC Scholar 2019", "Led development of iOS Health features", "App Store Featured Developer"],
     "bio": "iOS developer with deep expertise in Swift and mobile app architecture. Working on health and fitness features for iOS.",
-    "profileImage": "/images/profiles/robert.jpg",
     "isActive": true,
     "isMentor": true,
     "mentorshipAreas": ["iOS Development", "Mobile App Design", "Swift Programming"]
@@ -113,7 +107,6 @@
     "location": "Menlo Park, CA",
     "achievements": ["Meta Excellence Award", "Increased ad engagement by 40%", "Certified Growth Marketing Professional"],
     "bio": "Digital marketing professional with expertise in social media advertising and growth strategies. Leading marketing campaigns for Meta's business platform.",
-    "profileImage": "/images/profiles/amanda.jpg",
     "isActive": true,
     "isMentor": false,
     "mentorshipAreas": []
