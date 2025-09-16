@@ -1,0 +1,90 @@
+{
+  "totalAlumni": 1247,
+  "activeMentors": 89,
+  "totalDonations": 2850000,
+  "upcomingEvents": 12,
+  "registeredThisMonth": 23,
+  "mentorshipRequests": 156,
+  "departmentStats": [
+    {
+      "department": "Computer Science",
+      "alumni": 425,
+      "percentage": 34
+    },
+    {
+      "department": "Business Administration", 
+      "alumni": 298,
+      "percentage": 24
+    },
+    {
+      "department": "Engineering",
+      "alumni": 201,
+      "percentage": 16
+    },
+    {
+      "department": "Data Science",
+      "alumni": 134,
+      "percentage": 11
+    },
+    {
+      "department": "Marketing",
+      "alumni": 98,
+      "percentage": 8
+    },
+    {
+      "department": "Other",
+      "alumni": 91,
+      "percentage": 7
+    }
+  ],
+  "placementStats": [
+    {
+      "company": "Google",
+      "count": 15
+    },
+    {
+      "company": "Amazon", 
+      "count": 18
+    },
+    {
+      "company": "Microsoft",
+      "count": 12
+    },
+    {
+      "company": "Apple",
+      "count": 8
+    },
+    {
+      "company": "Tesla",
+      "count": 10
+    },
+    {
+      "company": "Meta",
+      "count": 9
+    },
+    {
+      "company": "Netflix",
+      "count": 6
+    },
+    {
+      "company": "Spotify",
+      "count": 4
+    }
+  ],
+  "monthlyRegistrations": [
+    { "month": "Jan", "count": 45 },
+    { "month": "Feb", "count": 52 },
+    { "month": "Mar", "count": 38 },
+    { "month": "Apr", "count": 61 },
+    { "month": "May", "count": 73 },
+    { "month": "Jun", "count": 69 }
+  ],
+  "donationTrends": [
+    { "month": "Jan", "amount": 125000 },
+    { "month": "Feb", "amount": 98000 },
+    { "month": "Mar", "amount": 142000 },
+    { "month": "Apr", "amount": 189000 },
+    { "month": "May", "amount": 167000 },
+    { "month": "Jun", "amount": 203000 }
+  ]
+}

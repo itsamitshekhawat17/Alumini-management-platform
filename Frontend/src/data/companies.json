@@ -1,0 +1,90 @@
+[
+  {
+    "id": "1",
+    "name": "Google",
+    "logo": "/images/companies/google.png",
+    "industry": "Technology",
+    "alumniCount": 15,
+    "headquarters": "Mountain View, CA",
+    "website": "https://google.com",
+    "description": "Leading technology company focused on search, cloud computing, and artificial intelligence.",
+    "recentPlacements": ["Sarah Johnson (2020)", "Mark Wilson (2021)", "Lisa Chang (2019)"]
+  },
+  {
+    "id": "2",
+    "name": "Microsoft",
+    "logo": "/images/companies/microsoft.png",
+    "industry": "Technology",
+    "alumniCount": 12,
+    "headquarters": "Redmond, WA",
+    "website": "https://microsoft.com",
+    "description": "Global technology company providing cloud services, productivity software, and enterprise solutions.",
+    "recentPlacements": ["Michael Chen (2019)", "Anna Rodriguez (2020)", "James Park (2021)"]
+  },
+  {
+    "id": "3",
+    "name": "Amazon",
+    "logo": "/images/companies/amazon.png",
+    "industry": "E-commerce/Cloud",
+    "alumniCount": 18,
+    "headquarters": "Seattle, WA",
+    "website": "https://amazon.com",
+    "description": "E-commerce and cloud computing giant with diverse business operations worldwide.",
+    "recentPlacements": ["David Rodriguez (2018)", "Kelly Zhang (2020)", "Brian Lee (2019)"]
+  },
+  {
+    "id": "4",
+    "name": "Apple",
+    "logo": "/images/companies/apple.png",
+    "industry": "Technology",
+    "alumniCount": 8,
+    "headquarters": "Cupertino, CA",
+    "website": "https://apple.com",
+    "description": "Consumer electronics and software company known for innovative products and design.",
+    "recentPlacements": ["Robert Kim (2017)", "Jennifer Wu (2020)", "Tom Anderson (2019)"]
+  },
+  {
+    "id": "5",
+    "name": "Netflix",
+    "logo": "/images/companies/netflix.png",
+    "industry": "Entertainment/Streaming",
+    "alumniCount": 6,
+    "headquarters": "Los Gatos, CA",
+    "website": "https://netflix.com",
+    "description": "Global streaming entertainment service with over 230 million subscribers worldwide.",
+    "recentPlacements": ["Emily Davis (2021)", "Carlos Martinez (2020)", "Rachel Green (2018)"]
+  },
+  {
+    "id": "6",
+    "name": "Tesla",
+    "logo": "/images/companies/tesla.png",
+    "industry": "Automotive/Energy",
+    "alumniCount": 10,
+    "headquarters": "Palo Alto, CA",
+    "website": "https://tesla.com",
+    "description": "Electric vehicle and clean energy company accelerating sustainable transport and energy.",
+    "recentPlacements": ["Jessica Wang (2020)", "Daniel Kim (2019)", "Sophie Liu (2021)"]
+  },
+  {
+    "id": "7",
+    "name": "Meta",
+    "logo": "/images/companies/meta.png",
+    "industry": "Social Media/VR",
+    "alumniCount": 9,
+    "headquarters": "Menlo Park, CA",
+    "website": "https://meta.com",
+    "description": "Social technology company building the next generation of social connection through VR and AR.",
+    "recentPlacements": ["Amanda Thompson (2019)", "Chris Wong (2020)", "Maya Patel (2018)"]
+  },
+  {
+    "id": "8",
+    "name": "Spotify",
+    "logo": "/images/companies/spotify.png",
+    "industry": "Music/Streaming",
+    "alumniCount": 4,
+    "headquarters": "Stockholm, Sweden",
+    "website": "https://spotify.com",
+    "description": "Digital music service providing access to millions of songs, podcasts, and playlists.",
+    "recentPlacements": ["Alex Patel (2021)", "Nina Johnson (2020)"]
+  }
+]
